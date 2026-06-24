@@ -1,0 +1,146 @@
+body {
+background-color: #f4f7fb;
+color: #102040;
+font-family: Arial, sans-serif;
+text-align: center;
+margin: 0; }
+/* Header style */
+.header {
+background-color: #3157c9;
+color: white;
+padding: 25px; }
+.header h1 {
+font-size: 36px; }
+.header a {
+color: white;
+margin: 10px;
+text-decoration: none; }
+/* General section style */
+.section {
+background-color: white;
+padding: 30px;
+margin: 15px;
+border: 1px solid #d9e2f3;
+border-radius: 12px; }
+/* Hero section */
+.hero img {
+width: 150px;
+border-radius: 50%; }
+.hero h2 {
+font-size: 30px;
+color: #102040; }
+.hero h3 {
+color: #3157c9; }
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #102040;
+}
+
+blockquote {
+    background-color: #eef9f0;
+    color: #2b7a4b;            
+    padding: 15px;             
+    margin: 15px 0;            
+    border-left: 5px solid #2b7a4b; 
+    border-radius: 4px;
+}
+
+ul {
+    list-style: none; 
+    padding: 0;
+    max-width: 450px;
+    margin: 0 auto;   
+}
+
+ul li {
+    background-color: #fff8f0; 
+    border: 1px solid #ffe3c2; 
+    border-radius: 6px;       
+    padding: 12px;             
+    margin-bottom: 10px;       
+    color: #d47a00;            
+    font-weight: bold;
+    text-align: left;         
+}
+
+.project {
+    background-color: #f8f6ff; 
+    border: 1px solid #d9d2f9; 
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 15px;
+    text-align: left;          
+}
+
+.project h3 {
+    margin: 0 0 5px 0;
+    color: #102040;
+}
+
+.project-link {
+    color: #3157c9;
+    text-decoration: none; 
+    font-weight: bold;
+    font-size: 14px;
+}
+
+form {
+    text-align: left;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    color: #102040;
+    font-size: 14px;
+}
+
+
+#name, #email, #subject, #message {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #d9e2f3;
+    border-radius: 6px;
+    box-sizing: border-box; 
+    background-color: #fff;
+}
+
+
+form input[type="submit"] {
+    background-color: #e91e63; 
+    color: white;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+
+.section:nth-of-type(1) {
+    background-color: #f2faf4; 
+}
+
+
+.section:nth-of-type(2) {
+    background-color: #fff9f2; 
+}
+
+
+.section:nth-of-type(3) {
+    background-color: #f8f6ff; 
+}
+
+
+.section:nth-of-type(4) {
+    background-color: #fff5f7; 
+}
